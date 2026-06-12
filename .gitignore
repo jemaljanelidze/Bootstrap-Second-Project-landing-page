@@ -1,0 +1,17 @@
+# დამოკიდებულებები (Dependencies)
+node_modules/
+
+# ოპერაციული სისტემის ფაილები
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# პროგრამის (VS Code) პარამეტრები
+.vscode/
+
+# ლოგები
+*.log
+
+# Sass და ბრაუზერის ქეში
+.sass-cache/
+*.css.map
